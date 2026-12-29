@@ -1,2 +1,15 @@
-- **[Change Proof](https://github.com/puffynNeroun/change-proof)** — Checks whether a new regression test catches the original bug. [Run the example](https://github.com/puffynNeroun/change-proof/tree/main/examples/quickstart) · [Sample report](https://github.com/puffynNeroun/change-proof/blob/main/examples/quickstart/sample-report.md)
-- **[Rulden](https://github.com/ruldenhq/rulden)** — GitHub workflow CLI. [My PR on recovering from a merge timeout](https://github.com/ruldenhq/rulden/pull/168)
+### [Change Proof](https://github.com/puffynNeroun/change-proof)
+
+Checks whether a new regression test would have caught the original bug. Runs each revision with its own tests, then the selected new tests against the base implementation. Expects an assertion failure; timeouts and import errors are reported separately.
+
+[Run the example](https://github.com/puffynNeroun/change-proof/tree/main/examples/quickstart) · [Sample report](https://github.com/puffynNeroun/change-proof/blob/main/examples/quickstart/sample-report.md) · [Verdict logic](https://github.com/puffynNeroun/change-proof/blob/main/src/core/evaluate-evidence.mjs)
+
+### [Rulden](https://github.com/ruldenhq/rulden)
+
+CLI for contract-driven pull request delivery. GitHub can merge a pull request even if the client never receives a response, so recovery is at-most-once: the merge request is sent once, then the result is reconciled against GitHub. If it cannot be verified, the CLI stops and tells the operator what to inspect.
+
+[Design rationale](https://github.com/ruldenhq/rulden/blob/main/docs/ENGINEERING_CASE_STUDY.md#retry-ownership-and-ambiguous-state-recovery) · [Recovery test](https://github.com/ruldenhq/rulden/blob/a8764e4e39b7eebc1664ec4e42612a6068af12c4/tools/forge-validator/test/merge-pr.test.mjs#L1305) · [Pull request](https://github.com/ruldenhq/rulden/pull/168)
+
+---
+
+`TypeScript` · `Node.js` · `Python` · `PostgreSQL` · `React` · `GitHub Actions`
