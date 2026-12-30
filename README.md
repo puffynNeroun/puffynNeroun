@@ -10,6 +10,10 @@ CLI for contract-driven pull request delivery. GitHub can merge a pull request e
 
 [Design rationale](https://github.com/ruldenhq/rulden/blob/main/docs/ENGINEERING_CASE_STUDY.md#retry-ownership-and-ambiguous-state-recovery) · [Recovery test](https://github.com/ruldenhq/rulden/blob/a8764e4e39b7eebc1664ec4e42612a6068af12c4/tools/forge-validator/test/merge-pr.test.mjs#L1305) · [Pull request](https://github.com/ruldenhq/rulden/pull/168)
 
+### [Last Stroke](https://laststrokeduel.pages.dev)
+
+Browser sword duel. Every brush stroke in the fight is drawn by code at runtime, with no image files. Written with AI agents under my direction. [Trailer](https://youtu.be/zfxn2NPAc-Q)
+
 ---
 
 `TypeScript` · `Node.js` · `Python` · `PostgreSQL` · `React` · `GitHub Actions`
