@@ -1,6 +1,6 @@
-### [Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/9327)
+### [Dreamshift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+is%3Amerged+author%3ApuffynNeroun)
 
-Merged fix in an open-source project. Search in the web, iOS and Android apps now finds Ukrainian words in either of two common spellings. The new tests fail on the old code and pass with the fix.
+Two merged fixes in an open-source project, each with a test that fails on the old code. Search in the web, iOS and Android apps now finds Ukrainian words in either of two common spellings ([#9327](https://github.com/dreamshiftdev/dreamshift/pull/9327)). A step that an agent cancels no longer counts as running, so the next message reaches the agent ([#9339](https://github.com/dreamshiftdev/dreamshift/pull/9339)).
 
 ### [Change Proof](https://github.com/puffynNeroun/change-proof)
 
