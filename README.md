@@ -1,3 +1,7 @@
+### [Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/9327)
+
+Merged fix in an open-source project. Search in the web, iOS and Android apps now finds Ukrainian words in either of two common spellings. The new tests fail on the old code and pass with the fix.
+
 ### [Change Proof](https://github.com/puffynNeroun/change-proof)
 
 Checks whether a new regression test would have caught the original bug. Runs each revision with its own tests, then the selected new tests against the base implementation. Expects an assertion failure; timeouts and import errors are reported separately.
